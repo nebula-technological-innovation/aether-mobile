@@ -1,0 +1,8 @@
+{
+  "android": {
+    "package": "com.anonymous.aetherchat"
+  },
+  "ios": {
+    "bundleIdentifier": "com.anonymous.aetherchat"
+  }
+}

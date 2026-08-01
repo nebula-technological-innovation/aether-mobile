@@ -1,0 +1,113 @@
+{
+  "flavors": [
+    {
+      "id": "nebula-core",
+      "displayName": "Nebula Core",
+      "android": {
+        "applicationId": "com.nebula.core",
+        "icon": "android/app/src/nebulaCore/res/mipmap-anydpi-v26/ic_launcher.xml",
+        "versionCodeOffset": 0
+      },
+      "ios": {
+        "bundleId": "com.nebula.core",
+        "icon": "ios/Assets/NebulaCore/AppIcon.appiconset",
+        "teamId": "TEAMCORE01"
+      },
+      "env": {
+        "apiBaseUrl": "https://api.nebulahq.work",
+        "authBaseUrl": "https://auth.nebulahq.work"
+      },
+      "features": {
+        "chat": true,
+        "voice": true,
+        "offlineMode": true
+      },
+      "freeTier": {
+        "adsEnabled": false,
+        "subscriptionRequired": false,
+        "monthlyMessageLimit": 500
+      },
+      "stores": {
+        "android": {
+          "track": "production"
+        },
+        "ios": {
+          "testFlightGroup": "Internal"
+        }
+      }
+    },
+    {
+      "id": "nebula-enterprise",
+      "displayName": "Nebula Enterprise",
+      "android": {
+        "applicationId": "com.nebula.enterprise",
+        "icon": "android/app/src/nebulaEnterprise/res/mipmap-anydpi-v26/ic_launcher.xml",
+        "versionCodeOffset": 2000
+      },
+      "ios": {
+        "bundleId": "com.nebula.enterprise",
+        "icon": "ios/Assets/NebulaEnterprise/AppIcon.appiconset",
+        "teamId": "TEAMENT01"
+      },
+      "env": {
+        "apiBaseUrl": "https://api.nebulahq.work",
+        "authBaseUrl": "https://auth.nebulahq.work"
+      },
+      "features": {
+        "chat": true,
+        "voice": true,
+        "offlineMode": true,
+        "sso": true
+      },
+      "freeTier": {
+        "adsEnabled": false,
+        "subscriptionRequired": true,
+        "monthlyMessageLimit": 1000
+      },
+      "stores": {
+        "android": {
+          "track": "internal"
+        },
+        "ios": {
+          "testFlightGroup": "Enterprise"
+        }
+      }
+    },
+    {
+      "id": "nebula-lite",
+      "displayName": "Nebula Lite",
+      "android": {
+        "applicationId": "com.nebula.lite",
+        "icon": "android/app/src/nebulaLite/res/mipmap-anydpi-v26/ic_launcher.xml",
+        "versionCodeOffset": 1000
+      },
+      "ios": {
+        "bundleId": "com.nebula.lite",
+        "icon": "ios/Assets/NebulaLite/AppIcon.appiconset",
+        "teamId": "TEAMLITE01"
+      },
+      "env": {
+        "apiBaseUrl": "https://api.nebulahq.work",
+        "authBaseUrl": "https://auth.nebulahq.work"
+      },
+      "features": {
+        "chat": true,
+        "voice": false,
+        "offlineMode": false
+      },
+      "freeTier": {
+        "adsEnabled": true,
+        "subscriptionRequired": false,
+        "monthlyMessageLimit": 100
+      },
+      "stores": {
+        "android": {
+          "track": "beta"
+        },
+        "ios": {
+          "testFlightGroup": "Beta"
+        }
+      }
+    }
+  ]
+}

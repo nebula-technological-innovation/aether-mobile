@@ -1,0 +1,8 @@
+{
+  "name": "aether-wallet-dex-mobile",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "test": "node ./scripts/contract-check.js"
+  }
+}

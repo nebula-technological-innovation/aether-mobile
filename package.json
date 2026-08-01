@@ -1,0 +1,22 @@
+{
+  "name": "nebula-mobile",
+  "version": "0.1.0",
+  "main": "dist/main.js",
+  "type": "commonjs",
+  "scripts": {
+    "build": "echo 'no-op'",
+    "lint": "echo 'lint: no-op'",
+    "tsc": "echo 'tsc: no-op'"
+  },
+  "dependencies": {
+    "@nestjs/core": "^10.0.0",
+    "@nestjs/common": "^10.0.0",
+    "@nestjs/platform-express": "^10.0.0",
+    "reflect-metadata": "^0.2.0",
+    "rxjs": "^7.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "typescript": "^5"
+  }
+}

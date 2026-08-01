@@ -1,0 +1,30 @@
+{
+  "name": "nebula-mobile",
+  "projectType": "application",
+  "root": "apps/mobile",
+  "sourceRoot": "apps/mobile/src",
+  "tags": [
+    "type:app",
+    "tier:1"
+  ],
+  "targets": {
+    "build": {
+      "executor": "@nx/ts:tsc",
+      "outputs": [
+        "{options.outputPath}"
+      ],
+      "options": {
+        "outputPath": "dist/apps/mobile",
+        "tsConfig": "apps/mobile/tsconfig.json"
+      }
+    },
+    "lint": {
+      "executor": "@nx/eslint:lint",
+      "options": {
+        "lintFilePatterns": [
+          "apps/mobile/**/*.ts"
+        ]
+      }
+    }
+  }
+}
